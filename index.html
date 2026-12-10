@@ -295,11 +295,11 @@ footer { border-top: 3px double var(--ink); padding-block: 1.6rem 3rem; font: 50
 footer .inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 2rem; }
 footer a { text-decoration: none; color: var(--ink); }
 
-/* ---------- Editorial treatment: square corners, ruled columns, no shadows ---------- */
+/* ---------- Editorial ---------- */
 a:focus-visible, button:focus-visible { border-radius: 0; }
 .medal:focus-visible { border-radius: 50%; }
 
-/* Boxed cards become open columns under a heavy rule, as in a newspaper or journal contents page */
+/* Boxed cards */
 .cards3, .pair, .dist, .proj, .edu, .ed, .toolkit, .jgroups, .cgrid { column-gap: 2.6rem; row-gap: 2.2rem; }
 .cards3 > *, .pair > *, .dist > *, .proj > *, .edu > *, .ed > *, .toolkit > *, .jgroups > *, .cgrid > * {
   background: none; border: 0; border-top: 2px solid var(--ink); border-radius: 0; box-shadow: none; padding: 1.1rem 0 0; transform: none;
@@ -317,8 +317,7 @@ a:focus-visible, button:focus-visible { border-radius: 0; }
 .pipe > div:first-child { padding-left: 0; }
 .pipe > div + div { border-left: 1px solid var(--rule); }
 
-/* Pills become rectangles, underlined keywords and text tabs */
-.btn { border-radius: 0; padding: 0.85rem 1.4rem; }
+  .btn { border-radius: 0; padding: 0.85rem 1.4rem; }
 .btn:hover { transform: none; }
 .chip { border: 0; border-bottom: 1px solid var(--gold); border-radius: 0; background: none; padding: 0.1rem 0; margin-right: 0.9rem; font-size: 0.84rem; }
 .chip:hover { transform: none; border-bottom-color: var(--orange); }
@@ -336,9 +335,9 @@ a:focus-visible, button:focus-visible { border-radius: 0; }
 .dots i { border-radius: 0; }
 .tl-item.now .dot { box-shadow: 0 0 0 1px var(--orange), 0 0 0 6px color-mix(in srgb, var(--orange) 18%, transparent); }
 
-/* Menu: text with a sliding underline */
+/* Menu */
 .nav a { border-radius: 0; -webkit-user-drag: none; }
-/* Apple-style spring: the underline overshoots a touch and settles; a soft tint lifts under the finger */
+/*  */
 .nav .ind { transition: transform 0.62s cubic-bezier(0.34, 1.45, 0.55, 1), width 0.62s cubic-bezier(0.34, 1.45, 0.55, 1), height 0.3s var(--ease); }
 .nav .ind::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2.1rem; background: var(--pill); opacity: 0; transform: scaleY(0.6); transform-origin: bottom; transition: opacity 0.25s var(--ease), transform 0.45s cubic-bezier(0.34, 1.45, 0.55, 1); pointer-events: none; z-index: -1; }
 .nav a { transition: color 0.3s var(--ease), transform 0.45s cubic-bezier(0.34, 1.45, 0.55, 1), opacity 0.3s var(--ease); }
@@ -353,7 +352,7 @@ a:focus-visible, button:focus-visible { border-radius: 0; }
 .nav { touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
 .nav .ind { top: auto; bottom: 0.1rem; height: 2px; border-radius: 0; background: var(--orange); }
 
-/* Previous and next page links at the foot of each page */
+/* */
 
 .avail { display: flex; align-items: center; gap: 0.7rem; margin: 1.6rem 0 0; padding-top: 0.9rem; border-top: 1px solid var(--rule); max-width: 37rem; font: 600 0.86rem/1.4 var(--util); }
 .avail a { color: var(--orange); }
